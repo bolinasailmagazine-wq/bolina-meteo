@@ -1,9 +1,9 @@
-METAR: 400 nuove osservazioni, 19 stazioni
-Ciclo ECMWF: 2026-12-01 12:00:00
+METAR: 0 nuove osservazioni, 19 stazioni
+Ciclo ECMWF: 2026-12-03 00:00:00
 ECMWF: 114 previsioni
 ICON-EU: 114 previsioni
 Previsioni nuove salvate: 228
-RIEPILOGO: 5709 coppie su 13200 previsioni, 58 cicli
+RIEPILOGO: 5709 coppie su 13428 previsioni, 58 cicli
   + 6 h  n=869  ECMWF mae 3.15 bias +0.74 | ICON mae 2.33 bias -1.07
   +12 h  n=1017  ECMWF mae 3.07 bias -0.04 | ICON mae 2.49 bias -1.33
   +24 h  n=999  ECMWF mae 3.07 bias -0.20 | ICON mae 2.55 bias -1.30
