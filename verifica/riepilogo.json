@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T18:25Z",
- "n_previsioni": 13770,
- "n_coppie": 5747,
+ "generated": "2026-12-06T02:45Z",
+ "n_previsioni": 13884,
+ "n_coppie": 5766,
  "cicli": [
   "2026-10-29T00:00Z",
   "2026-10-29T12:00Z",
@@ -86,20 +86,20 @@
  ],
  "totale": {
   "ecmwf": {
-   "n": 5747,
+   "n": 5766,
    "mae": 3.19,
    "bias": 0.02,
    "rmse": 4.16,
-   "dir_mae": 24.3,
-   "n_dir": 3233
+   "dir_mae": 24.4,
+   "n_dir": 3240
   },
   "icon": {
-   "n": 5747,
+   "n": 5766,
    "mae": 2.59,
    "bias": -1.31,
    "rmse": 3.43,
    "dir_mae": 18.9,
-   "n_dir": 3009
+   "n_dir": 3013
   }
  },
  "per_scadenza": {
@@ -195,20 +195,20 @@
   },
   "72": {
    "ecmwf": {
-    "n": 922,
-    "mae": 3.37,
-    "bias": -0.29,
-    "rmse": 4.35,
-    "dir_mae": 25.9,
-    "n_dir": 534
+    "n": 941,
+    "mae": 3.38,
+    "bias": -0.26,
+    "rmse": 4.37,
+    "dir_mae": 26.1,
+    "n_dir": 541
    },
    "icon": {
-    "n": 922,
-    "mae": 2.84,
+    "n": 941,
+    "mae": 2.83,
     "bias": -1.35,
     "rmse": 3.7,
-    "dir_mae": 22.1,
-    "n_dir": 509
+    "dir_mae": 22.0,
+    "n_dir": 513
    }
   }
  }
