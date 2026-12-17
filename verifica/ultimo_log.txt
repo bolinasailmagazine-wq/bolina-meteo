@@ -1,15 +1,15 @@
-METAR: 211 nuove osservazioni, 19 stazioni
-Ciclo ECMWF: 2026-12-16 12:00:00
+METAR: 400 nuove osservazioni, 19 stazioni
+Ciclo ECMWF: 2026-12-17 00:00:00
 ECMWF: 114 previsioni
-ICON-EU +6 h: file non disponibili
-ICON-EU +12 h: file non disponibili
-ICON-EU +24 h: file non disponibili
-ICON-EU +36 h: file non disponibili
-ICON-EU +48 h: file non disponibili
-ICON-EU +72 h: file non disponibili
+ICON-EU +6 h: errore ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='opendata.dwd.de', port=443): Max retries exceeded with url: /weather/nwp/icon-eu/grib/00/u_10m
+ICON-EU +12 h: errore ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='opendata.dwd.de', port=443): Max retries exceeded with url: /weather/nwp/icon-eu/grib/00/u_10m
+ICON-EU +24 h: errore ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='opendata.dwd.de', port=443): Max retries exceeded with url: /weather/nwp/icon-eu/grib/00/u_10m
+ICON-EU +36 h: errore ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='opendata.dwd.de', port=443): Max retries exceeded with url: /weather/nwp/icon-eu/grib/00/u_10m
+ICON-EU +48 h: errore ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='opendata.dwd.de', port=443): Max retries exceeded with url: /weather/nwp/icon-eu/grib/00/u_10m
+ICON-EU +72 h: errore ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='opendata.dwd.de', port=443): Max retries exceeded with url: /weather/nwp/icon-eu/grib/00/u_10m
 ICON-EU: 0 previsioni
-Previsioni nuove salvate: 0
-RIEPILOGO: 5766 coppie su 15252 previsioni, 59 cicli
+Previsioni nuove salvate: 114
+RIEPILOGO: 5766 coppie su 15366 previsioni, 59 cicli
   + 6 h  n=869  ECMWF mae 3.15 bias +0.74 | ICON mae 2.33 bias -1.07
   +12 h  n=1017  ECMWF mae 3.07 bias -0.04 | ICON mae 2.49 bias -1.33
   +24 h  n=1018  ECMWF mae 3.05 bias -0.19 | ICON mae 2.52 bias -1.29
